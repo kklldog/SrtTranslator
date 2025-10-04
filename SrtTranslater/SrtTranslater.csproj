@@ -16,9 +16,6 @@
     <None Update="appsettings.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
-    <None Update="Diana.In.Her.Own.Words.2017.720p.NATG.WEB-DL.DDP2.0.H264-NTb[EtHD].chi.srt">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
   </ItemGroup>
 
 </Project>
